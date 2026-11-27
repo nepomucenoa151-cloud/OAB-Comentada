@@ -204,58 +204,12 @@ export default function App() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        {/* Background Image with Overlay */}
-        <div 
-          className="absolute inset-0 bg-cover bg-center z-0"
-          style={{ 
-            backgroundImage: "url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=2000&auto=format&fit=crop')",
-          }}
-        >
-          <div className="absolute inset-0 bg-linear-to-r from-brand-dark via-brand-dark/90 to-brand-dark/40" />
-        </div>
-
-        <div className="container mx-auto px-6 md:px-12 relative z-10 py-20">
-          <div className="max-w-4xl">
-            <motion.div 
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="flex items-center gap-2 mb-6"
-            >
-              <div className="bg-[#d7ff00] text-black font-display font-black text-3xl md:text-4xl px-5 py-2 uppercase tracking-wide inline-block shadow-lg">OAB HACKEADA</div>
-            </motion.div>
-
-            <motion.h1 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="font-display text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-8"
-            >
-              Garanta <span className="text-brand-primary">50+ pontos</span> na prova da 1ª fase: O método prático com mais de <span className="text-brand-primary underline decoration-brand-accent">500 questões comentadas</span> para sua aprovação.
-            </motion.h1>
-
-            <motion.p 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              className="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl"
-            >
-              Descubra o padrão da banca FGV, aprenda o que realmente cai na prova e estude de forma inteligente mesmo com pouco tempo.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
-              className="mt-6"
-            >
-              <h2 className="text-2xl md:text-4xl font-display font-black tracking-wider text-[#d7ff00] uppercase inline-block border-b-4 border-[#d7ff00] pb-2">
-                DESCUBRA O PADRÃO AGORA!
-              </h2>
-            </motion.div>
-          </div>
-        </div>
+      <section className="relative w-full overflow-hidden bg-brand-dark">
+        <img
+          src="https://i.ibb.co/cKkR6JnV/Gemini-Generated-Image-cnups9cnups9cnup.jpg"
+          alt="OAB Hackeada"
+          className="w-full h-auto block object-cover"
+        />
       </section>
 
       {/* Features Grid */}
